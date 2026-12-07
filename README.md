@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # LexAI — Legal Contract Analyzer
 
 ## Project contribution
@@ -234,3 +230,7 @@ Contributions are welcome! To get started:
 Made with ⚖️ and AI · Not a substitute for real legal advice
 
 </div>
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
