@@ -1,5 +1,7 @@
 # LexAI — Legal Contract Analyzer
 
+**Contributions welcome:** [Browse open issues](../../issues) · [Report a bug or suggest a feature](../../issues/new/choose) · [Help build PDF report export](../../issues/1)
+
 ## Project contribution
 
 Helps users review contracts faster by surfacing clauses, potential risks, and plain-language considerations from supplied legal text.
@@ -208,7 +210,9 @@ The sidebar notes a planned production-grade stack:
 
 ##  Contributing
 
-Contributions are welcome! To get started:
+Contributions are welcome! Browse [open issues](../../issues), including the [PDF export request](../../issues/1), or [report a bug or suggest a feature](../../issues/new/choose). Please check for duplicates and describe your proposed approach on the issue before starting work. Use synthetic examples rather than real contracts or API keys in public reports.
+
+To get started:
 
 1. Fork the repository
 2. Create a feature branch: `git checkout -b feature/your-feature`
